@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía Alimenticia • Danila Home Team</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                  url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=2070');
+      background-size: cover;
+      background-position: center;
+    }
+    .card {
+      transition: all 0.5s ease;
+    }
+    .card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 overflow-x-hidden">
+
+  <!-- HERO -->
+  <header class="hero h-screen flex items-center text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center" data-aos="fade-up">
+      <h1 class="text-5xl md:text-7xl font-bold mb-4">Guía Alimenticia Diaria</h1>
+      <p class="text-2xl md:text-3xl mb-8">Come sano • Siente energía • Resultados reales</p>
+      <a href="#guia" 
+         class="inline-block bg-emerald-600 hover:bg-emerald-700 px-10 py-5 rounded-full text-lg font-medium transition">
+        Ver la guía completa ↓
+      </a>
+    </div>
+  </header>
+
+  <!-- Sobre mí -->
+  <section class="py-24 bg-emerald-50">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <h2 class="text-4xl md:text-5xl font-bold mb-6 text-gray-800">Hola, soy Danila Guia</h2>
+          <p class="text-lg text-gray-700 leading-relaxed">
+            Te comparto mi guía alimenticia sencilla y efectiva para mejorar tu salud desde casa. 
+            Sin complicaciones, solo comida real y horarios fáciles.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4" data-aos="fade-left">
+          <a href="https://wa.me/14374239937" 
+             class="flex-1 bg-green-600 hover:bg-green-700 text-white px-8 py-5 rounded-3xl font-medium flex items-center justify-center gap-3 text-lg transition">
+            💬 WhatsApp
+          </a>
+          
+          <a href="https://instagram.com/teamguiagirl" 
+             class="flex-1 bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white px-8 py-5 rounded-3xl font-medium flex items-center justify-center gap-3 text-lg transition">
+            📸 Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guía Alimenticia -->
+  <section id="guia" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16 text-gray-800" data-aos="fade-up">Mi Guía Alimenticia</h2>
+
+      <!-- Desayuno -->
+      <div class="grid md:grid-cols-2 gap-12 mb-20 items-center">
+        <div data-aos="fade-right">
+          <div class="card bg-white rounded-3xl p-8 shadow">
+            <div class="flex items-center gap-5 mb-6">
+              <span class="text-5xl">☕</span>
+              <div>
+                <p class="text-emerald-600 font-medium">8:00 AM - 11:00 AM</p>
+                <h3 class="text-3xl font-bold">Desayuno</h3>
+              </div>
+            </div>
+            <ul class="space-y-4 text-gray-700">
+              <li>✓ Té de canela sin azúcar</li>
+              <li>✓ Café sin azúcar</li>
+              <li>✓ Empieza el día ligero y activa tu metabolismo</li>
+            </ul>
+          </div>
+        </div>
+        <div data-aos="fade-left">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=2070" alt="Desayuno" class="rounded-3xl shadow-xl">
+        </div>
+      </div>
+
+      <!-- Almuerzo -->
+      <div class="grid md:grid-cols-2 gap-12 mb-20 items-center">
+        <div data-aos="fade-right">
+          <img src="https://images.unsplash.com/photo-1546069901-eacef0df6022?q=80&w=2070" alt="Almuerzo" class="rounded-3xl shadow-xl">
+        </div>
+        <div data-aos="fade-left">
+          <div class="card bg-white rounded-3xl p-8 shadow">
+            <div class="flex items-center gap-5 mb-6">
+              <span class="text-5xl">🍽️</span>
+              <div>
+                <p class="text-emerald-600 font-medium">12:00 PM - 2:00 PM</p>
+                <h3 class="text-3xl font-bold">Almuerzo</h3>
+              </div>
+            </div>
+            <p class="font-medium mb-4">Proteínas + Verduras + Sazón natural</p>
+            <ul class="grid grid-cols-2 gap-2 text-sm">
+              <li>• Pollo</li>
+              <li>• Salmón / Pescado</li>
+              <li>• Huevos</li>
+              <li>• Carne roja</li>
+              <li>• Guineos, yautía, ñame</li>
+              <li>• Ensalada y habichuelas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Merienda y Cena -->
+      <div class="grid md:grid-cols-2 gap-12">
+        <div data-aos="fade-up">
+          <div class="card bg-white rounded-3xl p-8 shadow">
+            <div class="flex items-center gap-5 mb-6">
+              <span class="text-5xl">🍎</span>
+              <div>
+                <p class="text-orange-600 font-medium">5:00 PM - 6:00 PM</p>
+                <h3 class="text-3xl font-bold">Merienda</h3>
+              </div>
+            </div>
+            <p class="text-xl">Todo tipo de frutas + Frutos secos</p>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="100">
+          <div class="card bg-white rounded-3xl p-8 shadow">
+            <div class="flex items-center gap-5 mb-6">
+              <span class="text-5xl">🌙</span>
+              <div>
+                <p class="text-purple-600 font-medium">8:00 PM - 10:00 PM</p>
+                <h3 class="text-3xl font-bold">Cena Detox</h3>
+              </div>
+            </div>
+            <p class="text-xl mb-4">Té con:</p>
+            <p class="text-gray-600">Apio • Pepino • Perejil • Limón • Manzana verde</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="py-20 bg-emerald-50">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-12 text-gray-800" data-aos="fade-up">¿Qué vas a lograr?</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="card bg-white p-10 rounded-3xl shadow" data-aos="fade-up" data-aos-delay="100">
+          <p class="text-6xl mb-4">⚡</p>
+          <h4 class="font-semibold text-xl">Más energía todo el día</h4>
+        </div>
+        <div class="card bg-white p-10 rounded-3xl shadow" data-aos="fade-up" data-aos-delay="200">
+          <p class="text-6xl mb-4">🧘</p>
+          <h4 class="font-semibold text-xl">Digestión ligera</h4>
+        </div>
+        <div class="card bg-white p-10 rounded-3xl shadow" data-aos="fade-up" data-aos-delay="300">
+          <p class="text-6xl mb-4">📈</p>
+          <h4 class="font-semibold text-xl">Resultados reales</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUEVA SECCIÓN: Sobre esta página -->
+  <section class="py-20 bg-white border-t border-gray-100">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="max-w-3xl mx-auto text-center" data-aos="fade-up">
+        <h2 class="text-3xl font-bold mb-8 text-gray-800">Sobre esta página</h2>
+        <div class="prose prose-lg text-gray-600 mx-auto">
+          <p>
+            Esta guía alimenticia fue creada por <strong>Danila Home Team</strong> con el objetivo de ayudar a personas como tú 
+            a mejorar su alimentación de forma práctica, realista y sin complicaciones.
+          </p>
+          <p class="mt-6">
+            La página fue desarrollada con mucho cariño utilizando tecnologías modernas como HTML, Tailwind CSS y animaciones suaves, 
+            para que puedas consultarla fácilmente desde tu celular o computadora.
+          </p>
+          <p class="mt-6 text-sm text-gray-500">
+            © 2026 Danila Home Team • Diseñada y desarrollada con dedicación desde Newmarket, Ontario.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-white py-12 text-center">
+    <p>© 2026 Danila Home Team • Guía Alimenticia desde casa • Newmarket, Ontario</p>
+  </footer>
+
+  <!-- Animaciones suaves -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      offset: 100
+    });
+  </script>
+</body>
+</html>
